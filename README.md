@@ -1,5 +1,4 @@
-# DeepBump 256 — ncnn build
-###### v0.1
+# DeepBump ncnn build — v0.1
 
 The DeepBump normal-map model, converted from ONNX to [ncnn](https://github.com/Tencent/ncnn)
 format so it can be loaded by ncnn-based tools.
@@ -7,7 +6,7 @@ format so it can be loaded by ncnn-based tools.
 This repository holds **only the model**. It is not a program, and it is not the DeepBump
 project — see [Origin](#origin) below for that.
 
-## Disclaimer — made with Claude
+## Disclaimer — Made with Claude
 
 This conversion, and this README, were produced with the help of [Claude](https://claude.ai)
 (Anthropic), working in Claude Code.
@@ -44,23 +43,20 @@ pip install pnnx
 pnnx deepbump256.onnx inputshape=[1,1,256,256]
 ```
 
-No weights were retrained, pruned or quantised. The conversion rewrites the same network into
+No weights were retrained, pruned or quantized. The conversion rewrites the same network into
 ncnn's own file format and fuses some activations into the convolutions ahead of them, which is
 a normal part of what pnnx does.
 
-## Corresponding source
+## Corresponding Source
 
 The preferred form for modifying this model is the original `deepbump256.onnx`, available from
 the upstream project linked above. The command that produced the files here is written out in
 full in the section above, so the conversion can be repeated from that original.
 
-## Using it
+## Usage
 
 Point any ncnn-based tool at this folder.
 
 ## License
 
 GPL-3.0, inherited from the upstream project. Full text in [`LICENSE`](LICENSE).
-
-This is a redistribution, not a relicensing. The copyright is HugoTini's; the GPL requires that
-the same terms travel with any copy, including a converted one.
